@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.xlsx
+*.zip
+data.csv
+doctor_notes.json
+physio_data.csv
+physio_report.xlsx
